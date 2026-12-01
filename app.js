@@ -27,10 +27,11 @@
 
   /* ---------------- Thumbnails ---------------- */
 
-  const docCards = document.querySelectorAll(".doc[data-pdf]");
+  const docCards = document.querySelectorAll("[data-pdf]");
 
   async function renderThumbnail(card) {
     const wrap = $(".doc-thumb", card);
+    if (!wrap) return; // e.g. a plain button that just opens the viewer
     const canvas = $("canvas", wrap);
     try {
       const pdf = await loadPdf(card.dataset.pdf);

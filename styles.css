@@ -481,6 +481,11 @@ body { position: relative; }
   transition: background 0.15s, color 0.15s;
 }
 
+button.project-link {
+  font: inherit;
+  cursor: pointer;
+}
+
 .project-link:hover {
   background: var(--card-hover);
   color: var(--text);
